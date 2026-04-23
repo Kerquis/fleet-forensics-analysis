@@ -1,0 +1,23 @@
+{
+    "name": "bad-fleet-forensics",
+    "version": "1.0.0",
+    "description": "On-chain forensics of an address-poisoning operation using the 0xbad* vanity prefix",
+    "type": "module",
+    "main": "main.js",
+    "scripts": {
+        "start": "node main.js"
+    },
+    "dependencies": {
+        "dotenv": "^16.4.0",
+        "p-throttle": "^8.1.0",
+        "viem": "^2.x"
+    },
+    "keywords": [
+        "ethereum",
+        "forensics",
+        "on-chain-analysis",
+        "address-poisoning",
+        "sybil-detection"
+    ],
+    "license": "MIT"
+}

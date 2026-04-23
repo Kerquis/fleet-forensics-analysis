@@ -7,9 +7,13 @@
 ## Why I built this
 
 After a few days of studying sybil analytics in crypto, I decided to analyze a random address on Etherscan and noticed something unusual - the gas price (gwei) was consistently low and fixed, outside typical priority ranges.
+
 After investigating the sending wallet, I discovered that it had processed over **35,000 transactions in just 12 days**, which immediately stood out as abnormal behavior.
+
 At that point, I realized that practical, hands-on investigation would be far more valuable than theory alone. I built this project as a case study to explore and analyze what appears to be coordinated phishing activity on-chain, focusing on wallet relationships, transaction patterns, and basic clustering heuristics.
+
 This project is a **pet project** created for learning purposes. It is not a production-ready forensic tool and has limitations and rough edges. I plan to refine and improve it as I gain more experience in blockchain analytics and on-chain investigations.
+
 Thanks for taking the time to check out this project.
 
 ## What is address poisoning?

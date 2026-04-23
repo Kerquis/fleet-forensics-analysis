@@ -1,4 +1,4 @@
-# Bad Fleet Forensics
+# fleet-forensics-analysis
 
 > On-chain investigation of an industrial-scale address-poisoning operation on Ethereum mainnet.
 > Starting from a single suspicious transaction, this tool reconstructs the attacker's
@@ -54,8 +54,8 @@ a junk recipient address. The sender: `0xbad000006db10503589262b55d09bb7b3c5e147
 Requires Node.js 20+ and an Alchemy / Etherscan API key.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/bad-fleet-forensics.git
-cd bad-fleet-forensics
+git clone https://github.com/Kerquis/fleet-forensics-analysis.git
+cd fleet-forensics-analysis
 npm install
 cp .env.example .env
 # edit .env with your keys

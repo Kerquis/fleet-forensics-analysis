@@ -1,5 +1,5 @@
 /**
- * Fleet-Forensics-Analysis — automated analysis of an address-poisoning operation.
+ * fleet-forensics-analysis — automated analysis of an address-poisoning operation.
  *
  * Starting from one suspicious transaction, this script reconstructs
  * the operational infrastructure: funder, worker fleet, batcher contract.

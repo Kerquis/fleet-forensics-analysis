@@ -1,5 +1,5 @@
 {
-    "name": "bad-fleet-forensics",
+    "name": "fleet-forensics-analysis",
     "version": "1.0.0",
     "description": "On-chain forensics of an address-poisoning operation using the 0xbad* vanity prefix",
     "type": "module",
